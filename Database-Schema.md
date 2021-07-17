@@ -1,5 +1,6 @@
 # Database Schema
-​
+
+![dbschema](https://i.imgur.com/0DD1AAH.png)
 ## Users 
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
