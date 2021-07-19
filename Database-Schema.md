@@ -42,7 +42,7 @@
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
 | userId | integer | NOT NULL | FK |
-| plantId | integer | NOT NULL | FK |
+| plantId | integer |  | FK |
 | title | varchar(50) | NOT NULL | |
 | description | text | NOT NULL | |
 | complete | boolean | NOT NULL | |
@@ -58,7 +58,7 @@
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
-| plantId | integer | | FK |
+| plantId | integer | NOT NULL | FK |
 | userId | integer | NOT NULL | FK |
 | body | text | NOT NULL | |
 | waterFreq | integer | | |
